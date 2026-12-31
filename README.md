@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🛍️ AdsMarket
+<img src="./docs/assets/adsmarket-banner.svg" alt="AdsMarket — modern full-stack classified marketplace" width="100%">
 
 ### Modern Classified Marketplace Platform
 
