@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./docs/assets/adsmarket-banner.svg" alt="AdsMarket — modern full-stack classified marketplace" width="100%">
+<img src="./adsmarket-banner.svg" alt="AdsMarket" width="700">
 
 ### Modern Classified Marketplace Platform
 
