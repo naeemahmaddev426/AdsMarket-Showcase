@@ -1,7 +1,9 @@
 
 <div align="center">
 
-<img src="./adsmarket-banner.svg" alt="AdsMarket" width="700">
+
+![AdsMarket](https://capsule-render.vercel.app/api?type=waving&color=0:10263D,100:193858&height=200&section=header&text=AdsMarket&fontSize=65&fontColor=FFFFFF&animation=fadeIn&desc=Buy%20Sell%20Discover%20Connect&descSize=18&descAlignY=75)
+
 
 ### Modern Classified Marketplace Platform
 
